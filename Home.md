@@ -8,7 +8,7 @@ Welcome to the Sudoku wiki!
 ### 💡 혼자하는 회의
 날짜 | 주제 | 회의록
 -- | -- | --
-2023-11-11|Figma를 통한 구성 요소 파악|[회의록]()
+2023-11-11|Figma를 통한 구성 요소 파악|[회의록 링크](https://github.com/ohdair/Sudoku/wiki/2023--11-11)
 
 ### 💡 버그 리포트
 
