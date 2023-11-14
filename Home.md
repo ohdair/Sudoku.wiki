@@ -2,7 +2,7 @@ Welcome to the Sudoku wiki!
 
 ### 💡 그라운드 룰
 ```
-
+MVC -> MVVM 구조로 넘어가는 과정을 적용하는 프로젝트
 ```
 
 ### 💡 혼자하는 회의
