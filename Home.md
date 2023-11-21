@@ -11,6 +11,7 @@ Welcome to the Sudoku wiki!
 |:-:|:-:|:-:|
 |2023-11-11|Figma를 통한 구성 요소 파악|[링크](https://github.com/ohdair/Sudoku/wiki/2023--11-11)|
 |2023-11-14|GameButton 추가|[링크](https://github.com/ohdair/Sudoku/wiki/2023--11-14)|
+|2023-11-20|NavigationBar 구성|[링크](https://github.com/ohdair/Sudoku/wiki/2023--11-20)|
 
 ### 💡 버그 리포트
 
