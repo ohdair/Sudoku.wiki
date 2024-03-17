@@ -2,8 +2,7 @@ Welcome to the Sudoku wiki!
 
 ### 💡 그라운드 룰
 ```
-1. MVC -> MVVM 구조로 넘어가는 과정을 적용하는 프로젝트
-2. 코드 관련 내용은 당일에 문서화 필수
+MVC -> MVVM 구조로 넘어가는 과정을 적용하는 프로젝트
 ```
 
 ### 💡 혼자하는 회의
@@ -12,7 +11,9 @@ Welcome to the Sudoku wiki!
 |2023-11-11|Figma를 통한 구성 요소 파악|[링크](https://github.com/ohdair/Sudoku/wiki/2023--11-11)|
 |2023-11-14|GameButton 추가|[링크](https://github.com/ohdair/Sudoku/wiki/2023-11-14)|
 |2023-11-20|NavigationBar 구성|[링크](https://github.com/ohdair/Sudoku/wiki/2023-11-20)|
-
+|2023-11-27|게임에 필요한 구성|[링크](https://github.com/ohdair/Sudoku/wiki/2023-11-27)|
+|2023-12-09|AlertView 추가|[링크](https://github.com/ohdair/Sudoku/wiki/2023-12-09)|
+|2023-12-12|RxSwift 도입|[링크](https://github.com/ohdair/Sudoku/wiki/2023-12-12)|
 ### 💡 버그 리포트
 
 
